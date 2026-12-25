@@ -30,4 +30,8 @@ jobs:
       - name: Install Dependencies
         run: npm install --no-audit
       
+      - name: Unit Testing
+        run: npm test
 
+
+        
